@@ -1,16 +1,16 @@
-# 👋 ¡Hola! Soy Daniel Ferrández  
+# 👋 Hi there! I'm Daniel Ferrández  
 
-🚀 **Desarrollador de aplicaciones móviles** especializado en  
-**Android (Kotlin), iOS (Swift) y Flutter (Dart)**  
+🚀 **Mobile Application Developer** specialized in  
+**Android (Kotlin), iOS (Swift) and Flutter (Dart)**  
 
-🎯 Ayudo a empresas y clientes a:  
-- 📱 Desarrollar apps móviles a medida  
-- 🛠️ Mantener y auditar aplicaciones existentes  
-- 👥 Organizar equipos de desarrollo con metodologías Agile  
+🎯 I help companies and clients with:  
+- 📱 Custom mobile app development  
+- 🛠️ App maintenance and code audits  
+- 👥 Team organization using Agile methodologies  
 
 ---
 
-## 🛠️ Tecnologías y Herramientas
+## 🛠️ Tech Stack
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white&style=for-the-badge)
 ![Swift](https://img.shields.io/badge/Swift-FA7343?logo=swift&logoColor=white&style=for-the-badge)
@@ -23,30 +23,30 @@
 
 ---
 
-## 📂 Proyectos Destacados  
+## 📂 Featured Projects  
 
 ### 🎬 Movie Explorer  
-App para explorar películas usando la API de TheMovieDB.  
+An app to explore movies using **TheMovieDB API**.  
 - 🔹 Android (Kotlin + Jetpack Compose)  
 - 🔹 iOS (SwiftUI)  
 - 🔹 Flutter (Dart)  
 
-📌 [Repositorio Android](#) | [Repositorio iOS](#) | [Repositorio Flutter](#)  
+📌 [Android Repo](#) | [iOS Repo](#) | [Flutter Repo](#)  
 
 ---
 
-### ✅ Próximos proyectos  
-- 📝 Task & Habit Tracker (tareas, hábitos, notificaciones, estadísticas)  
-- 🌍 Travel Companion (mapas, lugares de interés, favoritos)  
+### ✅ Upcoming Projects  
+- 📝 Task & Habit Tracker (tasks, habits, notifications, statistics)  
+- 🌍 Travel Companion (maps, points of interest, favorites)  
 
 ---
 
-## 🌐 Conecta conmigo
+## 🌐 Connect with me  
 
-[![Web](https://img.shields.io/badge/Web-danielferrandez.dev-FF7139?style=for-the-badge&logo=firefox)](https://danielferrandez.dev)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniel%20Ferrández-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/tuusuario)  
-[![Email](https://img.shields.io/badge/Email-Contactar-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tuemail@ejemplo.com)  
+[![Website](https://img.shields.io/badge/Website-danielferrandez.dev-FF7139?style=for-the-badge&logo=firefox)](https://danielferrandez.dev)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniel%20Ferrández-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/yourusername)  
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:youremail@example.com)  
 
 ---
 
-✨ *“Construyendo apps móviles que combinan tecnología, diseño y escalabilidad.”*  
+✨ *“Building mobile apps that combine technology, design and scalability.”*  
