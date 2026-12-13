@@ -1,52 +1,51 @@
-# 👋 Hi there! I'm Daniel Ferrández  
+![Banner: Daniel Ferrández Sánchez. Turning Ideas into Reality. Engineering, Product and Technical Leadership. danielferrandez.dev](assets/banner.svg)
 
-🚀 **Mobile Application Developer** specialized in  
-**Android (Kotlin), iOS (Swift) and Flutter (Dart)**  
+**Product Engineer · Technical Leadership**
 
-🎯 I help companies and clients with:  
-- 📱 Custom mobile app development  
-- 🛠️ App maintenance and code audits  
-- 👥 Team organization using Agile methodologies  
+Engineering digital solutions for real business challenges.
 
----
+## About me
 
-## 🛠️ Tech Stack
+I'm a Product Engineer with over eight years of professional experience in software engineering, combining technical leadership, product thinking and hands-on development.
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white&style=for-the-badge)
-![Swift](https://img.shields.io/badge/Swift-FA7343?logo=swift&logoColor=white&style=for-the-badge)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white&style=for-the-badge)  
-![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white&style=for-the-badge)
-![iOS](https://img.shields.io/badge/iOS-000000?logo=apple&logoColor=white&style=for-the-badge)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black&style=for-the-badge)  
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=github-actions&logoColor=white&style=for-the-badge)
-![Agile](https://img.shields.io/badge/Agile-Scrum-blue?style=for-the-badge)
+I bridge business needs and technology, taking digital products from concept and architecture to implementation, deployment and continuous improvement.
 
----
+My background in native mobile development provides a strong engineering foundation, while applied AI and automation extend the way I build products and solve problems.
 
-## 📂 Featured Projects  
+## What I do
 
-### 🎬 Movie Explorer  
-An app to explore movies using **TheMovieDB API**.  
-- 🔹 Android (Kotlin + Jetpack Compose)  
-- 🔹 iOS (SwiftUI)  
-- 🔹 Flutter (Dart)  
+| Area | Focus |
+|---|---|
+| **Software Engineering** | Software architecture, maintainability, testing and technical quality. |
+| **Technical Leadership** | Technical strategy, engineering decisions, team coordination and development practices. |
+| **Business & Product** | Translating business needs into practical, valuable digital solutions. |
+| **End-to-End Delivery** | From discovery and product definition to production and continuous evolution. |
 
-📌 [Android Repo](#) | [iOS Repo](#) | [Flutter Repo](#)  
+## Selected projects
 
----
+Real products, real challenges and engineering decisions.
 
-### ✅ Upcoming Projects  
-- 📝 Task & Habit Tracker (tasks, habits, notifications, statistics)  
-- 🌍 Travel Companion (maps, points of interest, favorites)  
+| Project | Engineering focus |
+|---|---|
+| **Stelios** | End-to-end SaaS development, multi-tenant architecture and automated quality controls. |
+| **Yagual Ads Auditor** | AI agents, MCP integration and business decision support. |
+| **Landing72** | Business process automation and AI-powered demo generation. |
+| **Discover** | Native Android development and automated data ingestion. |
+| **KLENOS** | Native iOS, deterministic recommendation engine and multi-agent development workflows. |
+| **Alpha Taller** | Multi-tenant operational software and business process digitalisation. |
+| **Respondia** | Subscription-based service architecture and commercial workflow automation. |
 
----
+Explore my projects at [danielferrandez.dev](https://danielferrandez.dev).
 
-## 🌐 Connect with me  
+## Engineering practices
 
-[![Website](https://img.shields.io/badge/Website-danielferrandez.dev-FF7139?style=for-the-badge&logo=firefox)](https://danielferrandez.dev)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniel%20Ferrández-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/yourusername)  
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:youremail@example.com)  
+- Software architecture and documented technical decisions.
+- Automated testing, quality gates and CI/CD.
+- API-first design and system integration.
+- AI-assisted engineering with human oversight.
+- Security, privacy and maintainability.
+- Incremental delivery and continuous product improvement.
 
----
+## Connect
 
-✨ *“Building mobile apps that combine technology, design and scalability.”*  
+[Website](https://danielferrandez.dev) · [LinkedIn](https://www.linkedin.com/in/danielferrandezsanchez/)
