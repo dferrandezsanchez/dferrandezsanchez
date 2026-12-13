@@ -23,15 +23,17 @@ My background in native mobile development provides a strong engineering foundat
 
 Real products, real challenges and engineering decisions.
 
+Each project links to its case study in my [Engineering Portfolio](https://github.com/dferrandezsanchez/engineering-portfolio).
+
 | Project | Engineering focus |
 |---|---|
-| **Stelios** | End-to-end SaaS development, multi-tenant architecture and automated quality controls. |
-| **Yagual Ads Auditor** | AI agents, MCP integration and business decision support. |
-| **Landing72** | Business process automation and AI-powered demo generation. |
-| **Discover** | Native Android development and automated data ingestion. |
-| **KLENOS** | Native iOS, deterministic recommendation engine and multi-agent development workflows. |
-| **Alpha Taller** | Multi-tenant operational software and business process digitalisation. |
-| **Respondia** | Subscription-based service architecture and commercial workflow automation. |
+| **[Stelios](https://github.com/dferrandezsanchez/engineering-portfolio/tree/main/projects/stelios)** | End-to-end SaaS development, multi-tenant architecture and automated quality controls. |
+| **[Yagual Ads Auditor](https://github.com/dferrandezsanchez/engineering-portfolio/tree/main/projects/yagual-ads-auditor)** | AI agents, MCP integration and business decision support. |
+| **[Landing72](https://github.com/dferrandezsanchez/engineering-portfolio/tree/main/projects/landing72)** | Business process automation and AI-powered demo generation. |
+| **[Discover](https://github.com/dferrandezsanchez/engineering-portfolio/tree/main/projects/discover)** | Native Android development and automated data ingestion. |
+| **[KLENOS](https://github.com/dferrandezsanchez/engineering-portfolio/tree/main/projects/klenos)** | Native iOS, deterministic recommendation engine and multi-agent development workflows. |
+| **[Alpha Taller](https://github.com/dferrandezsanchez/engineering-portfolio/tree/main/projects/alpha-taller)** | Multi-tenant operational software and business process digitalisation. |
+| **[Respondia](https://github.com/dferrandezsanchez/engineering-portfolio/tree/main/projects/respondia)** | Subscription-based service architecture and commercial workflow automation. |
 
 Explore my projects at [danielferrandez.dev](https://danielferrandez.dev).
 
