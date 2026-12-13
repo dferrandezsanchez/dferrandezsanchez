@@ -2,8 +2,6 @@
 
 **Product Engineer · Technical Leadership**
 
-Engineering digital solutions for real business challenges.
-
 ## About me
 
 I'm a Product Engineer with over eight years of professional experience in software engineering, combining technical leadership, product thinking and hands-on development.
